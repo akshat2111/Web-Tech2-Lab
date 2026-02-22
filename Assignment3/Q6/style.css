@@ -1,0 +1,45 @@
+h1 {
+    font-family: Arial, sans-serif;
+    color: darkblue;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    color: darkgreen;
+}
+
+p{
+    font-family: "Courier New", monospace;
+    font-size: 18px;
+    font-style: italic;
+}
+body{
+    background-image: url("bg.png");
+    background-repeat: repeat;
+}
+section {
+    background-image: url("section_bg.png");
+    background-repeat: no-repeat;
+    background-position: right top;
+    padding: 40px;            
+}
+
+a:link{
+    text-decoration: none;
+    color:orangered;
+    font-size: 20px;
+}
+ a:visited {
+    color: purple;
+}
+
+a:active {
+    color: blue;
+}
+ a:hover {
+    color: green;
+    text-decoration: underline;
+}
+a{
+    cursor: crosshair;
+}

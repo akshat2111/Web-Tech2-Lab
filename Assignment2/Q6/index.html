@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q1</title>
+</head>
+<body>
+   <h2>Marks Calculation</h2>
+    <label for="marks1">Enter Marks for Subject 1:</label>
+    <input type="number" id="marks1" placeholder="Enter marks for Subject 1" required>
+    
+    <label for="marks2">Enter Marks for Subject 2:</label>
+    <input type="number" id="marks2" placeholder="Enter marks for Subject 2" required>
+    
+    <label for="marks3">Enter Marks for Subject 3:</label>
+    <input type="number" id="marks3" placeholder="Enter marks for Subject 3" required>
+    
+    <button onclick="calculate()">Calculate</button>
+    
+    <div class="result">
+        <p id="totalMarks"></p>
+        <p id="averageMarks"></p>
+        <p id="result"></p>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

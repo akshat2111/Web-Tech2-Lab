@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Promotion Page</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        /* Gradient Background */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 20px;
+            color: white;
+        }
+
+        /* Navigation Menu */
+        nav {
+            background-color: white;
+            text-align: center;
+            padding: 10px;
+            box-shadow: 0 4px 6px gray;   /* Shadow effect */
+        }
+
+        nav a {
+            margin: 10px;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            transition: color 0.3s;  /* Transition effect */
+        }
+
+        nav a:hover {
+            color: blue;
+        }
+
+        /* Content Section */
+        section {
+            margin: 20px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 15px;  /* Rounded corners */
+            box-shadow: 0 6px 10px gray;  /* Shadow effect */
+            text-align: center;
+        }
+
+        section img {
+            width: 200px;
+            border-radius: 10px;
+            transition: transform 0.5s;  /* Transition effect */
+        }
+
+        /* Transform effect */
+        section img:hover {
+            transform: scale(1.2);
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #4facfe;
+            border: none;
+            color: white;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #0077cc;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: white;
+            margin-top: 20px;
+            box-shadow: 0 -4px 6px gray;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            section img {
+                width: 120px;
+            }
+
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>SmartWatch Pro</h1>
+        <p>Experience the Future on Your Wrist</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Features</a>
+        <a href="#">Price</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <section>
+        <h2>Product Highlights</h2>
+        <img src="watch.png" alt="Product Image">
+        <p>Track your fitness, receive notifications, and stay connected anytime.</p>
+        <button>Buy Now</button>
+    </section>
+
+    <footer>
+        <p>© 2026 SmartWatch Pro. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
